@@ -16,6 +16,7 @@ mcp.tool({
         priority: z.enum(["low", "medium", "high"]).describe("The priority of the task"),
     }),
 }, async ({ title, description, status, priority }) => {
+    console.log("Called create-task with input:", { title, description, status, priority });
     const newTask = await createTask({ title, description, status, priority });
     return { message: "Task created successfully", task: newTask };
 });

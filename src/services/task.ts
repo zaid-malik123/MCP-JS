@@ -11,6 +11,7 @@ type Task = {
 
 export const createTask = async (task: Task) => {
 
+
     const newTask = await db.insert(tasks).values(task).returning();
 
     return newTask;

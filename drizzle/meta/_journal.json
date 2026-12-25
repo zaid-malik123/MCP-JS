@@ -8,6 +8,13 @@
       "when": 1798200136905,
       "tag": "0000_fearless_loki",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798208409271,
+      "tag": "0001_icy_manta",
+      "breakpoints": true
     }
   ]
 }
