@@ -1,0 +1,43 @@
+{
+  "name": "mcp-js",
+  "version": "1.0.0",
+  "description": "learning mcp server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx src/main.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaid-malik123/MCP-JS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/zaid-malik123/MCP-JS/issues"
+  },
+  "homepage": "https://github.com/zaid-malik123/MCP-JS#readme",
+  "dependencies": {
+    "@langchain/core": "^1.5.7",
+    "@langchain/google": "^0.2.23",
+    "@langchain/langgraph": "^1.8.2",
+    "@langchain/mcp-adapters": "^2.0.3",
+    "@prefecthq/fastmcp-ts": "^1.21.0",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
+    "langchain": "^1.6.14",
+    "pg": "^8.23.1",
+    "postgres": "^4.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.31.11"
+  }
+}
